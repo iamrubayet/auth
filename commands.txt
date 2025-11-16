@@ -1,0 +1,8 @@
+#docker build .
+#docker tag sha256:0a7358b7ca8f960a2bd77482412b26f7045f2e062f95384ddcd0982ea9ec5d31 donrubayet/auth:latest
+docker login -u donrubayet
+docker push donrubayet/auth:latest
+minikube start
+k9s
+kubectl apply -f ./
+kubectl get pods
